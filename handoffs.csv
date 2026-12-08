@@ -1,0 +1,12 @@
+sequence,packet,version,sender,recipient,decision_or_action,evidence_or_next_step
+1,brief,B1,Coordinator,Gifty,Approve plan,Release window and zero paid spend
+2,brief,B1,Gifty,Creative and distribution,Start parallel preparation,Shared title credits and formats
+3,artwork,C2,Creative,Distribution,Check cover,Featured artist spelling differs from metadata
+4,credits,M1,Distribution,Gifty,Request clarification,Delivery on hold
+5,credits,M2,Gifty,Creative,Confirm corrected spelling,Revise cover
+6,artwork,C3,Creative,Coordinator,Hand off revised asset,Distribution confirms credit matches M2
+7,delivery,D2,Coordinator,Gifty,Request delivery approval,C3 plus M2 plus reviewed master
+8,delivery,D2,Gifty,Distribution,Approve D2,Record simulated receipt R1
+9,promotion,P1,Promotion,Gifty,Request post approval,Feed and story previews with verified destination and zero spend
+10,promotion,P1,Gifty,Promotion,Approve P1,Record simulated post references in recap
+11,recap,A1,Measurement,Gifty,Review campaign,Compare first seven days by channel before extending
